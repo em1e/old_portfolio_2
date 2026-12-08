@@ -329,7 +329,7 @@ function initializeSkillDetails() {
   function displaySkillsForCategory(category: string, grouped: Record<string, Array<[string, number]>>) {
     skillList!.innerHTML = ''
     const skills = grouped[category] || []
-    skills.forEach(([skillKey, count]) => {
+    skills.forEach(([skillKey]) => {
       const btn = document.createElement('button')
       btn.style.padding = '0.5rem 1rem'
       btn.style.background = 'rgba(208, 129, 89, 0.2)'
